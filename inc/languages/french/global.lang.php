@@ -268,6 +268,7 @@ $l['postbit_status_online'] = "En ligne";
 $l['postbit_status_offline'] = "Hors ligne";
 $l['postbit_status_away'] = "Absent";
 $l['postbit_edited'] = "Dernière modification de ce message : {1} par";
+$l['postbit_edit_information'] = "Informations concernant la modification du message";
 $l['postbit_editreason'] = "Raison de la modification";
 $l['postbit_ipaddress'] = "Adresse IP";
 $l['postbit_ipaddress_logged'] = "Enregistrée";
