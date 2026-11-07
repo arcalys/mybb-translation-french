@@ -19,6 +19,8 @@ $l['manage_post_icons_desc'] = "Cette section vous permet de gérer les icônes 
 $l['name_desc'] = "Nom de l’icône de message.";
 $l['image_path'] = "Chemin de l’image";
 $l['image_path_desc'] = "Chemin vers l’image de l’icône. Pour utiliser des images différentes en fonction du thème, utilisez <strong>{theme}</strong> pour représenter le répertoire d’images du thème courant.";
+$l['font_icon_class'] = "Classe d’icône (CSS)";
+$l['font_icon_class_desc'] = "Facultatif. Saisissez un nom de classe d’icône (par exemple : <strong>bug</strong>). Laissez vide pour utiliser le chemin de l’image.";
 $l['save_post_icon'] = "Enregistrer";
 $l['reset'] = "Réinitialiser";
 
@@ -32,7 +34,8 @@ $l['save_post_icons'] = "Enregistrer";
 $l['no_post_icons'] = "Il n’y a actuellement aucune icône de message sur votre forum.";
 
 $l['error_missing_name'] = "Veuillez saisir un nom pour cette icône.";
-$l['error_missing_path'] = "Veuillez saisir un chemin pour l’image de cette icône.";
+$l['error_missing_path_or_icon'] = "Veuillez saisir un chemin d’image ou un nom de classe d’icône.";
+$l['error_invalid_icon_class'] = "Veuillez saisir un nom de classe d’icône valide.";
 $l['error_missing_path_multiple'] = "Veuillez saisir un chemin pour les images des icônes.";
 $l['error_invalid_path'] = "Veuillez saisir un chemin valide.";
 $l['error_no_images'] = "Aucune icône de message n’a été trouvée dans le répertoire spécifié ou toutes les icônes ont déjà été ajoutées.";
