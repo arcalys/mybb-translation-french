@@ -1,8 +1,8 @@
 name: Incorrect translation
 description: Report an inaccurate, unclear or inconsistent translation
-title: "[Incorrect translation]: "
+title: ""
 labels:
-  - bug
+  - "type:bug"
 body:
   - type: markdown
     attributes:
