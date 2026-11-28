@@ -1,6 +1,5 @@
 name: New translation
 description: Request a translation for text that is still missing or untranslated
-title: ""
 labels:
   - "type:feature"
 body:

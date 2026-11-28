@@ -1,6 +1,5 @@
 name: General translation request
 description: Suggest another improvement to the French translation
-title: ""
 labels:
   - "type:enhancement"
 body:

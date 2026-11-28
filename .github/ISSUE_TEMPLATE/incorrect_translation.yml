@@ -1,6 +1,5 @@
 name: Incorrect translation
 description: Report an inaccurate, unclear or inconsistent translation
-title: ""
 labels:
   - "type:bug"
 body:
