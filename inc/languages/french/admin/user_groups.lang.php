@@ -76,7 +76,8 @@ $l['mod_cp'] = "Panneau de modération";
 $l['stars'] = "Nombre d’étoiles";
 $l['star_image'] = "Emplacement de l’image utilisée pour les étoiles";
 $l['user_stars'] = "Affichage des étoiles";
-$l['user_stars_desc'] = "Si vous indiquez un nombre d’étoiles et l’emplacement d’une image, cette image sera affichée pour les membres de ce groupe. Utilisez <strong>{theme}</strong> pour représenter le répertoire d’images du thème courant.";
+$l['user_stars_desc'] = "Indiquez un nombre d’étoiles ainsi qu’une image d’étoile ou une icône de rang. L’icône de rang est prioritaire si les deux sont définies. Utilisez <strong>{theme}</strong> dans le chemin de l’image pour représenter le répertoire d’images de chaque thème. Le nombre d’étoiles ne prend effet que si le titre par défaut n’est pas vide.";
+$l['rank_icon'] = "Icône de rang";
 $l['group_image'] = "Image du groupe";
 $l['group_image_desc'] = "Vous pouvez définir une image qui s’affichera sous chaque message publié par les utilisateurs appartenant à ce groupe. Utilisez <strong>{lang}</strong> pour représenter la langue choisie par l’utilisateur si des images de groupe traduites sont disponibles.";
 $l['general_options'] = "Options générales";
@@ -207,6 +208,7 @@ $l['error_invalid_group_leader'] = "Le responsable de groupe spécifié est inva
 $l['error_missing_namestyle_username'] = "Veuillez utiliser {username} dans le style d’affichage.";
 $l['error_disallowed_namestyle_username'] = "Vous ne pouvez pas utiliser les balises script, meta ou base dans le style d’affichage.";
 $l['error_disallowed_starimage_path'] = "Vous ne pouvez pas utiliser les balises script, meta ou base dans le chemin de l’image des étoiles.";
+$l['error_invalid_rank_icon'] = "Vous n’avez pas saisi un nom d’icône de rang valide.";
 $l['error_default_group_delete'] = "Les groupes par défaut ne peuvent pas être supprimés.";
 $l['error_cannot_have_both_types'] = "Un groupe librement accessible ne peut pas être à la fois soumis à approbation et sur invitation. Veuillez choisir l’une des deux options.";
 
