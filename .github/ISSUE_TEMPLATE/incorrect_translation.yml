@@ -1,0 +1,66 @@
+name: Incorrect translation
+description: Report an inaccurate, unclear or inconsistent translation
+title: "[Incorrect translation]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve the French translation. Please provide enough context for us to locate and review the text.
+
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      description: Where does the text appear in MyBB?
+      placeholder: "For example: Admin CP > Users & Groups > Users"
+    validations:
+      required: true
+
+  - type: textarea
+    id: current_translation
+    attributes:
+      label: Current French translation
+      description: Copy the exact French text that appears in MyBB.
+      placeholder: Current translated text
+    validations:
+      required: true
+
+  - type: textarea
+    id: source_text
+    attributes:
+      label: Original English text
+      description: Copy the corresponding English source text, if available.
+      placeholder: Original English text
+
+  - type: textarea
+    id: expected_translation
+    attributes:
+      label: Suggested correction
+      description: What should the French translation say instead, and why?
+      placeholder: Suggested French text and a short explanation
+    validations:
+      required: true
+
+  - type: input
+    id: mybb_version
+    attributes:
+      label: MyBB version
+      placeholder: "For example: 1.9.0"
+
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional context
+      description: Add screenshots, links, or other useful details. Please remove any personal or sensitive information.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the existing issues to make sure this has not already been reported.
+          required: true
+        - label: I have not included personal or sensitive information.
+          required: true

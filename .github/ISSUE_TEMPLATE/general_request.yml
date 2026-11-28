@@ -1,0 +1,43 @@
+name: General translation request
+description: Suggest another improvement to the French translation
+title: "[Translation request]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for translation-related suggestions that do not fit the other categories.
+
+  - type: textarea
+    id: request
+    attributes:
+      label: What would you like to improve?
+      description: Describe the requested change and the problem it would solve.
+      placeholder: Please describe your suggestion clearly.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: Proposed solution
+      description: Explain how the French translation could be improved, including example wording where relevant.
+
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional context
+      description: Add screenshots, links, or other useful details. Please remove any personal or sensitive information.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the existing issues to make sure this has not already been suggested.
+          required: true
+        - label: This request concerns the French translation, not MyBB core or a third-party plugin or theme.
+          required: true
+        - label: I have not included personal or sensitive information.
+          required: true

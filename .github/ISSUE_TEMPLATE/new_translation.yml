@@ -1,0 +1,66 @@
+name: New translation
+description: Request a translation for text that is still missing or untranslated
+title: "[New translation]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form when text from MyBB is missing from the French translation or still appears in English.
+
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      description: Where does the untranslated or missing text belong in MyBB?
+      placeholder: "For example: User CP > Edit Profile"
+    validations:
+      required: true
+
+  - type: textarea
+    id: source_text
+    attributes:
+      label: Original English text
+      description: Copy the exact English source text to translate.
+      placeholder: Original English text
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_translation
+    attributes:
+      label: Proposed French translation
+      description: Suggest a French translation, if you have one.
+      placeholder: Suggested French text
+
+  - type: input
+    id: source_reference
+    attributes:
+      label: Source reference
+      description: Link to the upstream MyBB file or provide its path and language key, if known.
+      placeholder: "For example: inc/languages/english/example.lang.php — example_key"
+
+  - type: input
+    id: mybb_version
+    attributes:
+      label: MyBB version
+      placeholder: "For example: 1.9.0"
+
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional context
+      description: Add screenshots, links, or other useful details. Please remove any personal or sensitive information.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the existing issues to make sure this has not already been requested.
+          required: true
+        - label: This text belongs to MyBB itself, not to a third-party plugin or theme.
+          required: true
+        - label: I have not included personal or sensitive information.
+          required: true
