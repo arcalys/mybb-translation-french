@@ -1,7 +1,6 @@
 name: General translation request
 description: Suggest another improvement to the French translation
-labels:
-  - "type:enhancement"
+type: Enhancement
 body:
   - type: markdown
     attributes:

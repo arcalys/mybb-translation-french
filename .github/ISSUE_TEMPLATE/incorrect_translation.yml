@@ -1,7 +1,6 @@
 name: Incorrect translation
 description: Report an inaccurate, unclear or inconsistent translation
-labels:
-  - "type:bug"
+type: Bug
 body:
   - type: markdown
     attributes:
